@@ -3,7 +3,7 @@ import time
 
 JAMF_URL = "https://domain.jamfcloud.com"
 
-CLIENT_ID = "
+CLIENT_ID = ""
 CLIENT_SECRET = ""
 
 
