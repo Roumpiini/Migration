@@ -149,7 +149,7 @@ item 6 success "Initialize Jamf Management Framework"
 # FILEVAULT / INVENTORY
 item 7 wait "Auditing security parameters..."
 if [[ "$(fdesetup status)" == "FileVault is On." ]]; then
-    /usr/local/bin/jamf recon -endUsername "$LOGGED_IN_USER" -realname "$(id -F "$LOGGED_IN_USER")" -email "${LOGGED_IN_USER}@abtasty.com"
+    /usr/local/bin/jamf recon -endUsername "$LOGGED_IN_USER" -realname "$(id -F "$LOGGED_IN_USER")" -email "${LOGGED_IN_USER}@old.com"
     sleep 5
 fi
 item 7 success "Verify FileVault & Security Keys"
